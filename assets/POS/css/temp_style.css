@@ -1,0 +1,260 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap");
+* {
+  box-sizing: border-box;
+}
+
+.fix {
+  overflow: hidden;
+}
+
+.floatleft {
+  float: left;
+}
+
+.special_textbox {
+  font-size: 12px;
+  text-align: center;
+}
+
+.slimScrollBar {
+  top: 4px !important;
+  width: 7px !important;
+}
+
+textarea:focus,
+input:focus,
+#plus_button {
+  outline: none;
+}
+
+.bigdrop {
+  width: 300px !important;
+}
+
+*:focus {
+  outline: none;
+}
+
+select {
+  padding-left: 5px;
+  padding-right: 25px;
+  background: url(data:image/gif;base64,R0lGODlhCwALAJEAAAAAAP///xUVFf///yH5BAEAAAMALAAAAAALAAsAAAIPnI+py+0/hJzz0IruwjsVADs=);
+  background-repeat: no-repeat;
+  background-position: 95% 42%;
+}
+
+/* button:hover, */
+.holder .operation_button:hover {
+  background-color: #ff9800;
+}
+
+.wrapper {
+  min-height: 250px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.header_part_left_left {
+  width: 15.2%;
+  float: left;
+  padding: 3px 0;
+}
+
+.header_part_left .b2 {
+  display: flex;
+  justify-content: space-between;
+}
+
+.header_part_left .b2 button {
+  width: 49%;
+}
+
+.order_condition {
+  margin: 5px 0px 0px 0px;
+  border-top: 2px solid #f5f5f5;
+  padding: 5px 0px 0px 0px;
+}
+
+.header_part_left {
+  width: 49%;
+  float: left;
+  padding: 3px 0px;
+  margin-right: 1%;
+}
+
+.header_part_left button {
+  margin-left: 0%;
+}
+
+.header_part_right {
+  width: 49%;
+  float: right;
+  padding: 3px 0px;
+}
+
+.header_part_right {
+  display: flex;
+  justify-content: space-between;
+}
+
+.header_part_right .header_single_button_holder a {
+  color: #222;
+}
+
+.header_part_right .header_single_button_holder {
+  width: 33%;
+}
+
+@media (max-width: 767px) {
+  .header_part_right .header_single_button_holder button i {
+    font-size: 20px;
+  }
+  .header_part_right .header_single_button_holder button .btn-text {
+    display: none;
+  }
+}
+
+.single_button_middle_holder button {
+  width: 100%;
+}
+
+.header_part_right .header_single_button_holder button {
+  width: 97%;
+}
+
+.single_button_middle_holder .search-holder .select2-container {
+  width: 100% !important;
+}
+
+.main_left,
+.main_middle,
+.main_right {
+  background-color: white;
+  border-radius: 5px 5px 5px 5px;
+  display: block;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+#main_part {
+  display: grid;
+  padding: 7px 7px;
+}
+
+.grocery_main_part_on {
+  grid-template-columns: 50% 40% 9%;
+  gap: 0.5%;
+}
+
+.main_part_pharmacy {
+  grid-template-columns: 50% 49.5%;
+  gap: 0.5%;
+}
+
+.grocery_main_part_on .main_right .category_items {
+  margin: unset;
+}
+
+.grocery_main_part_on .main_right .category_items .single_item {
+  background-color: #f1f1f1 !important;
+  box-shadow: none !important;
+}
+
+.grocery_main_part_on .main_right .category_items .single_item .item_name {
+  font-size: 16px;
+  font-weight: 500;
+  text-align: start;
+}
+
+.grocery_main_part_on .main_right .category_items .single_item .item_price {
+  font-size: 14px;
+}
+
+.grocery_single_on {
+  grid-template-columns: 100%;
+}
+
+.grocery_single_off {
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)) !important;
+}
+
+.grocery_main_part_off {
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+#alternative_item_render h6 {
+  font-size: 25px;
+  text-align: center;
+  color: #999da9;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+.main_left {
+  width: 14%;
+  position: relative;
+}
+
+.holder .operation_button {
+  background-color: #f5f5f5;
+  border-radius: 5px;
+  text-align: center;
+  margin: 5px 5px;
+  transition: background-color 0.3s;
+}
+
+.holder .operation_button:hover {
+  background-color: #ff9800;
+}
+
+/* Cambios en los botones del footer */
+.cus_pos_modal .pos__modal__footer button {
+  background-color: #f5f5f5;
+  color: #222222;
+  border-radius: 3px;
+  border: none;
+  outline: none;
+  padding: 8px 10px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.cus_pos_modal .pos__modal__footer button:hover {
+  background-color: #ff9800;
+}
+
+/* Cambios en el botón de modal footer */
+.cus_pos_modal .default__modal__footer button {
+  background-color: #ff9800;
+  color: white;
+  border-radius: 3px;
+  border: none;
+  outline: none;
+  padding: 8px 20px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.cus_pos_modal .default__modal__footer button:hover {
+  background-color: #ff8000;
+}
+
+/* Cambios en el color de la gráfica */
+.graphic_line {
+  stroke: #666666 !important;
+  fill: #666666 !important;
+}
+
+.graphic_area {
+  fill: rgba(102, 102, 102, 0.2) !important;
+}
+
+/* Cambios en el menú lateral */
+aside#pos__sidebar .pos__menu__list > li > a > svg {
+  transition: color 0.3s;
+}
+
+aside#pos__sidebar .pos__menu__list > li:hover > a > svg {
+  color: #ff9800;
+}
