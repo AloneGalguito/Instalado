@@ -24,7 +24,7 @@ body {
 }
 
 .bg__purple {
-  background-color: #9c27b0 !important;
+  background-color: #DC4405 !important;
   color: #fff !important;
 }
 .bg__blue {
@@ -182,9 +182,9 @@ textarea {
     input {
       display: none;
       &:checked ~ label {
-        color: #8b5cf6 ;
+        color: #DC4405 ;
         background-color: rgba(139, 92, 246, 0.1) !important;
-        border-color: #8b5cf6 ;
+        border-color: #DC4405 ;
       }
     }
     label {
@@ -209,9 +209,9 @@ textarea {
       transition: color 0.15s ease-in-out, background-color 0.15s ease-in-out,
         border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
       &:hover {
-        color: #8b5cf6 ;
+        color: #DC4405 ;
         background-color: rgba(139, 92, 246, 0.1) !important;
-        border-color: #8b5cf6 ;
+        border-color: #DC4405 ;
       }
       &:focus {
         box-shadow: rgba(48, 126, 243, 0.1) !important;
